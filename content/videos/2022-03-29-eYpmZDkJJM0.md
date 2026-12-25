@@ -7,8 +7,8 @@ videoId: "eYpmZDkJJM0"
 videoUrl: "https://www.youtube.com/watch?v=eYpmZDkJJM0"
 thumbnailUrl: "https://i.ytimg.com/vi_webp/eYpmZDkJJM0/sddefault.webp"
 subdomain: "https://worldgyan.com"
-metaTitle: "Angular pipe part 2 | Advance Angular 13 Tutorials | Technology & AI"
-metaDescription: "Watch Angular pipe part 2 | Advance Angular 13 Tutorials in English | Async pipes | Transforming Data on https://worldgyan.com. Complete video archive, key takeaways, and comprehensive resources."
+metaTitle: "Angular Async Pipes Part 2 (English) | WorldGyan"
+metaDescription: "Part 2 of the Angular 13 async pipes guide in English focusing on transforming reactive data streams cleanly in Angular components."
 tags: ["pipes", "pipe", "advance", "Transforming Data Using Pipes - Angular", "Async pipes", "using", "observables", "transforming", "tutorial", "Advance Angular 13 Tutorials in English", "async", "how to use pipe", "tutorials", "why we are using Pipes", "data"]
 ---
 

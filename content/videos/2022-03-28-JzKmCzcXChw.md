@@ -7,8 +7,8 @@ videoId: "JzKmCzcXChw"
 videoUrl: "https://www.youtube.com/watch?v=JzKmCzcXChw"
 thumbnailUrl: "https://i.ytimg.com/vi/JzKmCzcXChw/sddefault.jpg"
 subdomain: "https://worldgyan.com"
-metaTitle: "Buyback correctly in Zerodha Kite | Buyback with Z | Technology & AI"
-metaDescription: "Watch Buyback correctly in Zerodha Kite | Buyback with Zerodha Kite Status | share still showing in Demat on https://worldgyan.com. Complete video archive, key takeaways, and comprehensive resources."
+metaTitle: "Zerodha Kite Buyback Status & Demat Guide | WorldGyan"
+metaDescription: "Understand how share buybacks work in Zerodha Kite, how to check buyback status, and why tendered shares may temporarily appear in your Demat account."
 tags: ["guide", "kite", "how to check buyback status in zerodha", "complete", "correctly", "Can I sell shares after buyback record date?", "demo", "how to apply for buyback in hdfc securities Buyback with Zerodha Kite Issue", "apply", "buyback", "buybacks", "zerodha", "issue", "taxability", "forms"]
 ---
 

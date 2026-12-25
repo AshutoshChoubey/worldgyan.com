@@ -7,7 +7,7 @@ videoId: "MemnHpWTfBU"
 videoUrl: "https://www.youtube.com/watch?v=MemnHpWTfBU"
 thumbnailUrl: "https://i.ytimg.com/vi/MemnHpWTfBU/sddefault.jpg"
 subdomain: "https://worldgyan.com"
-metaTitle: "Tricky JavaScript Interview Questions & Answers | WorldGyan"
+metaTitle: "Tricky JavaScript Interview Questions (Pt 29) | WorldGyan"
 metaDescription: "Prepare for your next frontend developer role with advanced and tricky JavaScript interview questions, output-based puzzles, and expert solutions on WorldGyan."
 tags: ["javascript interview questions", "tricky javascript interview questions", "advanced javascript interview questions", "javascript interview questions and answers", "javascript interview preparation", "javascript tricky output questions", "frontend developer interview", "javascript for freshers", "javascript for experienced", "worldgyan", "ashutosh choubey", "js interview questions", "javascript coding interview", "javascript tutorial in english", "full stack developer roadmap"]
 ---

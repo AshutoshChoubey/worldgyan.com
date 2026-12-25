@@ -7,7 +7,7 @@ videoId: "t2QbpUJwpUs"
 videoUrl: "https://www.youtube.com/watch?v=t2QbpUJwpUs"
 thumbnailUrl: "https://i.ytimg.com/vi_webp/t2QbpUJwpUs/sddefault.webp"
 subdomain: "https://worldgyan.com"
-metaTitle: "Angular Unit Testing with Jasmine & Karma | WorldGyan"
+metaTitle: "Angular Unit Testing Crash Course: Jasmine | WorldGyan"
 metaDescription: "Learn Angular unit testing with Jasmine and Karma. Understand karma.conf.js, test.ts, and why unit testing is essential. Get source code at WorldGyan."
 tags: ["Angular Unit Testing", "Jasmine and Karma", "Angular Testing Tutorial", "karma.conf.js", "test.ts", "Why unit testing", "Angular unit testing interview questions", "Angular Jasmine unit test tutorial", "Angular unit testing best practices", "Angular 8 unit testing tutorial", "Angular 11 unit test case", "Angular components testing", "Angular services testing", "WorldGyan Angular", "Ashutosh Kumar Choubey"]
 ---

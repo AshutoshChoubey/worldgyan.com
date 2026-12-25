@@ -7,7 +7,7 @@ videoId: "VW5LcNDTMpw"
 videoUrl: "https://www.youtube.com/watch?v=VW5LcNDTMpw"
 thumbnailUrl: "https://i.ytimg.com/vi_webp/VW5LcNDTMpw/sddefault.webp"
 subdomain: "https://worldgyan.com"
-metaTitle: "Master Data Structures & Algorithms in JS | WorldGyan"
+metaTitle: "DSA in JavaScript: Interview Prep (Part 3) | WorldGyan"
 metaDescription: "Learn Data Structures and Algorithms in JavaScript. Prepare for top product-based companies and crack tech interviews with WorldGyan's expert roadmap."
 tags: ["data structures and algorithms", "learn data structures and algorithms using javascript", "data structures and algorithms in javascript", "crack product based companies", "competitive coding roadmap", "how to start programming", "where to learn dsa", "where to learn graphs", "where to learn trees", "what is tabulation", "faang interview prep", "software engineering interview", "javascript dsa tutorial", "worldgyan", "ashutosh choubey"]
 ---

@@ -7,7 +7,7 @@ videoId: "jI6eUlQDFss"
 videoUrl: "https://www.youtube.com/watch?v=jI6eUlQDFss"
 thumbnailUrl: "https://i.ytimg.com/vi_webp/jI6eUlQDFss/sddefault.webp"
 subdomain: "https://worldgyan.com"
-metaTitle: "Master RxJS Subjects: BehaviorSubject, ReplaySubject & AsyncSubject"
+metaTitle: "RxJS BehaviorSubject, Replay & AsyncSubject | WorldGyan"
 metaDescription: "Learn the core differences between RxJS BehaviorSubject, ReplaySubject, and AsyncSubject with practical Angular examples on WorldGyan."
 tags: ["rxjs", "behaviorsubject", "replaysubject", "asyncsubject", "angular", "angular rxjs", "rxjs subjects", "rxjs tutorial", "angular developer", "javascript interview questions", "frontend development", "observable vs subject", "worldgyan", "ashutosh choubey", "angular 13"]
 ---

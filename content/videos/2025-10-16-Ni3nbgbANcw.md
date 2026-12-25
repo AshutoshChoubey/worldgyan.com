@@ -7,7 +7,7 @@ videoId: "Ni3nbgbANcw"
 videoUrl: "https://www.youtube.com/watch?v=Ni3nbgbANcw"
 thumbnailUrl: "https://i.ytimg.com/vi/Ni3nbgbANcw/maxresdefault.jpg"
 subdomain: "https://worldgyan.com"
-metaTitle: "RxJS Higher Order Observables & Map Operators in Hindi | WorldGyan"
+metaTitle: "RxJS Higher-Order Map Operators (Hindi) | WorldGyan"
 metaDescription: "Learn RxJS Higher Order Observables in Hindi. Master switchMap, mergeMap, concatMap, and exhaustMap with clear Angular examples and interview tips."
 tags: ["RxJS", "switchMap", "mergeMap", "concatMap", "exhaustMap", "Higher Order Observables", "Angular in Hindi", "RxJS operators", "Angular interview questions", "TypeScript tutorial", "Frontend development", "JavaScript programming", "Web development", "WorldGyan", "Ashutosh Choubey"]
 ---

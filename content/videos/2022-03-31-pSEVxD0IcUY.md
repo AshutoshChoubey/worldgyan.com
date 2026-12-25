@@ -7,8 +7,8 @@ videoId: "pSEVxD0IcUY"
 videoUrl: "https://www.youtube.com/watch?v=pSEVxD0IcUY"
 thumbnailUrl: "https://i.ytimg.com/vi_webp/pSEVxD0IcUY/sddefault.webp"
 subdomain: "https://worldgyan.com"
-metaTitle: "1 | Shopify Guide for developer for Beginners in H | Technology & AI"
-metaDescription: "Watch 1 | Shopify Guide for developer for Beginners in Hindi 2022 | How and why Use Shopify on https://worldgyan.com. Complete video archive, key takeaways, and comprehensive resources."
+metaTitle: "Shopify Developer Guide Part 1 (Hindi) | WorldGyan"
+metaDescription: "Part 1 of the beginner Shopify developer series in Hindi explaining how Shopify works and why developers build storefronts on the platform."
 tags: ["shopify training in hindi", "guide", "Shopify App Development", "account", "developer", "What is shopify", "shopfiy", "facebook", "Shopify Theme development", "online tutorials in hindi", "beginners", "pixel", "shopify tutorial", "shopify tutorials in hindi", "earn money with shopify"]
 ---
 
